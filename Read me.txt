@@ -1,0 +1,23 @@
+# Probeats – Maquettage 
+
+Evaluation réalisé sur Figma dans le cadre de ma formation développeur web.
+
+## Contenu du projet
+
+* Wireframes desktop et mobile
+* Maquette homepage
+* Design System
+
+## Pages réalisées
+
+* Accueil
+* Produit
+* Commande
+* À propos
+* Assistance
+
+## Outils utilisés
+
+* Figma
+* GitHub
+
